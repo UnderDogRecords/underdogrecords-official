@@ -122,6 +122,9 @@
   .extra-card p{color:var(--text-2);font-size:14.5px;margin-bottom:14px}
   .extra-card-wide{grid-column:1/-1}
   .release-links{display:flex;flex-wrap:wrap;gap:10px}
+  .catalog-layer{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+  .catalog-layer:first-of-type{border-top:none;padding-top:0;margin-top:4px}
+  .catalog-layer h4{font-size:16px;margin-bottom:6px}
 
   /* News */
   .news-card{background:var(--bg-2);border:1px solid var(--line-gold);border-radius:var(--radius);padding:28px 30px}
@@ -413,21 +416,24 @@
           <p>UnderDog、全5曲。</p>
           <a class="btn btn-outline" href="https://linkco.re/eGmVCeXt" target="_blank" rel="noopener noreferrer">LinkCoreで聴く</a>
         </div>
-        <div class="extra-card">
-          <h3>TuneCore配信カタログ</h3>
-          <p>TuneCoreから配信中のカタログは、TuneCoreアーティストページへ。</p>
-          <a class="btn btn-outline" href="https://www.tunecore.co.jp/artists?id=1110872" target="_blank" rel="noopener noreferrer">TuneCoreアーティストページへ</a>
-        </div>
         <div class="extra-card extra-card-wide">
-          <h3>DistroKid配信リリース</h3>
-          <p>DistroKidから配信中のリリースは、各HyperFollowから聴けます。</p>
-          <div class="release-links">
-            <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/part2-feat-yen" target="_blank" rel="noopener noreferrer">『音楽家なら音で揺らせPart.2 feat. Y.E.N』</a>
-            <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/dream-catcher" target="_blank" rel="noopener noreferrer">EP『揺れるDream Catcher』</a>
-            <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/fm-radio-800hz" target="_blank" rel="noopener noreferrer">『FM Radio 800hz』</a>
-            <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/part2-ud-solo-version" target="_blank" rel="noopener noreferrer">『音楽家なら音で揺らせPart.2 (UD Solo version)』</a>
-            <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/iyggzgnyk36" target="_blank" rel="noopener noreferrer">『異国聖夜伝聞噺』</a>
-            <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/SQFXpwsWmSL" target="_blank" rel="noopener noreferrer">『愛しのミドルフィンガー』</a>
+          <h3>配信カタログ</h3>
+          <div class="catalog-layer">
+            <h4>TuneCore</h4>
+            <p>TuneCoreから配信中のカタログは、TuneCoreアーティストページへ。</p>
+            <a class="btn btn-outline btn-sm" href="https://www.tunecore.co.jp/artists?id=1110872" target="_blank" rel="noopener noreferrer">TuneCoreアーティストページへ</a>
+          </div>
+          <div class="catalog-layer">
+            <h4>DistroKid</h4>
+            <p>DistroKidから配信中のリリースは、各HyperFollowから聴けます。</p>
+            <div class="release-links">
+              <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/part2-feat-yen" target="_blank" rel="noopener noreferrer">『音楽家なら音で揺らせPart.2 feat. Y.E.N』</a>
+              <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/dream-catcher" target="_blank" rel="noopener noreferrer">EP『揺れるDream Catcher』</a>
+              <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/fm-radio-800hz" target="_blank" rel="noopener noreferrer">『FM Radio 800hz』</a>
+              <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/part2-ud-solo-version" target="_blank" rel="noopener noreferrer">『音楽家なら音で揺らせPart.2 (UD Solo version)』</a>
+              <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/iyggzgnyk36" target="_blank" rel="noopener noreferrer">『異国聖夜伝聞噺』</a>
+              <a class="btn btn-outline btn-sm" href="https://distrokid.com/hyperfollow/underdog29/SQFXpwsWmSL" target="_blank" rel="noopener noreferrer">『愛しのミドルフィンガー』</a>
+          </div>
           </div>
         </div>
       </div>
